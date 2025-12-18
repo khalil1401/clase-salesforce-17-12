@@ -3,3 +3,5 @@
 Vamos con todo!
 
 quinto guardado.
+
+Estas son las funcionalidades del sprint-1
